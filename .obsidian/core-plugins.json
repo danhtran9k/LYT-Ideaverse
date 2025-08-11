@@ -14,10 +14,11 @@
   "note-composer",
   "command-palette",
   "slash-command",
+  "bookmarks",
   "outline",
   "word-count",
   "slides",
   "workspaces",
   "file-recovery",
-  "publish"
+  "sync"
 ]
