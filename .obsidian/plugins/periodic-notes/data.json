@@ -9,35 +9,35 @@
       "day": {
         "enabled": true,
         "format": "",
-        "folder": "Calendar",
+        "folder": "Calendar/2022",
         "openAtStartup": false,
-        "templatePath": "Atlas/Utilities/Templates/Template, Properties, Daily Note (Kit).md"
+        "templatePath": "Extras/Templates/Template Metadata T1.md"
       },
       "week": {
         "enabled": true,
-        "format": "YYYY-MM-[w]ww",
-        "folder": "Calendar",
+        "format": "YYYY-MM-DD-[w]ww",
+        "folder": "Calendar/2022",
         "openAtStartup": false,
-        "templatePath": "Atlas/Utilities/Templates/Template, Properties, Daily Note (Kit).md"
+        "templatePath": ""
       },
       "month": {
         "enabled": true,
         "format": "",
-        "folder": "Calendar",
+        "folder": "Calendar/2022/Monthly",
         "openAtStartup": false,
-        "templatePath": "Atlas/Utilities/Templates/Template, Properties, Daily Note (Kit).md"
+        "templatePath": ""
       },
       "quarter": {
-        "enabled": false,
+        "enabled": true,
         "format": "",
-        "folder": "Calendar",
+        "folder": "",
         "openAtStartup": false,
         "templatePath": ""
       },
       "year": {
-        "enabled": false,
+        "enabled": true,
         "format": "",
-        "folder": "Calendar",
+        "folder": "",
         "openAtStartup": false,
         "templatePath": ""
       },
@@ -46,15 +46,42 @@
     },
     {
       "day": {
-        "folder": "",
-        "enabled": false
+        "enabled": true,
+        "format": "",
+        "folder": "Calendar/2022/Meetings",
+        "openAtStartup": false,
+        "templatePath": "Extras/Templates/Template Metadata T1.md"
       },
-      "week": {},
-      "month": {},
-      "quarter": {},
-      "year": {},
-      "id": "Reliable Human",
-      "ctime": "2023-05-25T20:22:55-07:00"
+      "week": {
+        "enabled": false,
+        "format": "YYYY-MM-DD-[w]ww",
+        "folder": "Calendar/2022/Meetings",
+        "openAtStartup": false,
+        "templatePath": ""
+      },
+      "month": {
+        "enabled": false,
+        "format": "",
+        "folder": "Calendar/2022/Monthly",
+        "openAtStartup": false,
+        "templatePath": ""
+      },
+      "quarter": {
+        "enabled": false,
+        "format": "",
+        "folder": "",
+        "openAtStartup": false,
+        "templatePath": ""
+      },
+      "year": {
+        "enabled": false,
+        "format": "",
+        "folder": "",
+        "openAtStartup": false,
+        "templatePath": ""
+      },
+      "id": "Meetings",
+      "ctime": "2022-04-26T16:26:24-07:00"
     }
   ],
   "enableTimelineComplication": true,

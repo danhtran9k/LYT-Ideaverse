@@ -1,12 +1,26 @@
 {
   "pluginList": [
-    "Lisandra-dev/obsidian-snippet-downloader"
+    "thesolarmonk/obsidian-searchlight",
+    "liamcain/obsidian-periodic-notes",
+    "trey-wallis/obsidian-notion-like-tables",
+    "qawatake/obsidian-core-search-assistant-plugin",
+    "alexandru-dinu/obsidian-sortable",
+    "Quorafind/Obsidian-Big-Calendar",
+    "kometenstaub/top-bar-buttons",
+    "jmilldotdev/obsidian-corkboard",
+    "tomzorz/obsidian-link-archive",
+    "valentine195/obsidian-fantasy-calendar"
   ],
   "pluginSubListFrozenVersion": [],
-  "themesList": [],
+  "themesList": [
+    {
+      "repo": "nickmilo/LYT-Mode",
+      "lastUpdate": "2022-01-07T03:54:17Z"
+    }
+  ],
   "updateAtStartup": false,
   "updateThemesAtStartup": false,
-  "ribbonIconEnabled": true,
+  "ribbonIconEnabled": false,
   "loggingEnabled": false,
   "loggingPath": "BRAT-log",
   "loggingVerboseEnabled": false,
