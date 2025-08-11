@@ -1,4 +1,1 @@
-{
-  "format": "YYYY-MM-DD hmma",
-  "folder": "+"
-}
+{"format":"YYYY-MM-DD hmma","folder":"Timestamps"}

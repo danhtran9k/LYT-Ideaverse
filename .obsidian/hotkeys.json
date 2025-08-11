@@ -8,9 +8,16 @@
     }
   ],
   "editor:open-search": [],
-  "daily-notes": [],
-  "daily-notes:goto-prev": [],
-  "daily-notes:goto-next": [],
+  "daily-notes:goto-next": [
+    {
+      "modifiers": [
+        "Alt",
+        "Ctrl",
+        "Mod"
+      ],
+      "key": "K"
+    }
+  ],
   "editor:swap-line-up": [
     {
       "modifiers": [
@@ -25,13 +32,6 @@
         "Alt"
       ],
       "key": "S"
-    },
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl"
-      ],
-      "key": "ArrowRight"
     }
   ],
   "workspaces:load": [],
@@ -54,6 +54,14 @@
     }
   ],
   "editor:toggle-fold": [],
+  "insert-template": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "T"
+    }
+  ],
   "app:open-vault": [
     {
       "modifiers": [
@@ -62,6 +70,25 @@
         "Mod"
       ],
       "key": "O"
+    }
+  ],
+  "open-with-default-app:show": [
+    {
+      "modifiers": [
+        "Alt",
+        "Ctrl",
+        "Mod"
+      ],
+      "key": "I"
+    }
+  ],
+  "graph:open-local": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "G"
     }
   ],
   "workspace:edit-file-title": [
@@ -82,6 +109,15 @@
     }
   ],
   "note-refactor-obsidian:app:extract-selection-content-only": [],
+  "calendar:open-weekly-note": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "M"
+    }
+  ],
   "table-editor-obsidian:table-control-bar": [
     {
       "modifiers": [
@@ -92,15 +128,6 @@
     }
   ],
   "editor:delete-paragraph": [],
-  "app:delete-file": [
-    {
-      "modifiers": [
-        "Alt",
-        "Mod"
-      ],
-      "key": "Backspace"
-    }
-  ],
   "editor:open-link-in-new-leaf": [
     {
       "modifiers": [
@@ -113,7 +140,8 @@
   "note-refactor-obsidian:app:extract-selection-first-line": [
     {
       "modifiers": [
-        "Mod"
+        "Mod",
+        "Shift"
       ],
       "key": "R"
     }
@@ -135,6 +163,30 @@
         "Mod"
       ],
       "key": "R"
+    }
+  ],
+  "file-explorer:move-file": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "M"
+    }
+  ],
+  "sliding-panes-obsidian:toggle-sliding-panes-leaf-auto-width": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "0"
+    },
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "["
     }
   ],
   "note-composer:split-file": [
@@ -166,6 +218,34 @@
   ],
   "hotkeysplus-obsidian:better-toggle-todo": [],
   "app:toggle-default-new-pane-mode": [],
+  "cycle-through-panes:cycle-through-panes-reverse": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": "Tab"
+    },
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "Tab"
+    }
+  ],
+  "cycle-through-panes:cycle-through-panes": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": "Q"
+    },
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "Q"
+    }
+  ],
   "nldates-obsidian:nlp-today": [],
   "workspaces-plus:open-workspaces-plus": [
     {
@@ -173,6 +253,14 @@
         "Alt"
       ],
       "key": "Escape"
+    }
+  ],
+  "app:go-back": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "A"
     }
   ],
   "editor:focus-left": [
@@ -220,8 +308,24 @@
       "key": "ArrowLeft"
     }
   ],
-  "editor:fold-all": [],
-  "editor:unfold-all": [],
+  "editor:fold-all": [
+    {
+      "modifiers": [
+        "Alt",
+        "Ctrl"
+      ],
+      "key": "ArrowUp"
+    }
+  ],
+  "editor:unfold-all": [
+    {
+      "modifiers": [
+        "Alt",
+        "Ctrl"
+      ],
+      "key": "ArrowDown"
+    }
+  ],
   "hotkeysplus-obsidian:toggle-bullet-number": [
     {
       "modifiers": [
@@ -297,7 +401,7 @@
       "modifiers": [
         "Mod"
       ],
-      "key": "5"
+      "key": "4"
     }
   ],
   "workspace:copy-url": [
@@ -312,14 +416,36 @@
   "obsidian-citation-plugin:insert-citation": [],
   "hotkeysplus-obsidian:toggle-embed": [],
   "hotkeysplus-obsidian:toggle-block-quote": [],
-  "periodic-notes:next-weekly-note": [],
-  "periodic-notes:prev-weekly-note": [],
+  "periodic-notes:next-weekly-note": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": "8"
+    }
+  ],
+  "periodic-notes:prev-weekly-note": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": "7"
+    }
+  ],
+  "periodic-notes:open-weekly-note": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": "9"
+    }
+  ],
   "periodic-notes:prev-monthly-note": [],
   "obsidian-excalidraw-plugin:excalidraw-autocreate": [
     {
       "modifiers": [
-        "Alt",
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
       "key": "N"
     }
@@ -327,8 +453,8 @@
   "obsidian-excalidraw-plugin:excalidraw-autocreate-and-embed": [
     {
       "modifiers": [
-        "Alt",
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
       "key": "J"
     }
@@ -336,8 +462,8 @@
   "obsidian-excalidraw-plugin:excalidraw-insert-transclusion": [
     {
       "modifiers": [
-        "Alt",
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
       "key": "U"
     }
@@ -346,8 +472,8 @@
   "obsidian-excalidraw-plugin:insert-image": [
     {
       "modifiers": [
-        "Alt",
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
       "key": "I"
     }
@@ -358,34 +484,48 @@
       "modifiers": [
         "Mod"
       ],
-      "key": "4"
+      "key": "D"
     }
   ],
-  "app:go-back": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "A"
-    },
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl"
-      ],
-      "key": "ArrowLeft"
-    }
-  ],
-  "graph:open-local": [
+  "editor:insert-tag": [],
+  "obsidian-auto-link-title:enhance-url-with-title": [
     {
       "modifiers": [
         "Alt",
         "Mod"
       ],
-      "key": "G"
+      "key": "L"
     }
   ],
-  "insert-template": [
+  "obsidian-auto-link-title:auto-link-title-paste": [
+    {
+      "modifiers": [
+        "Alt",
+        "Ctrl",
+        "Mod"
+      ],
+      "key": "V"
+    }
+  ],
+  "app:delete-file": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "Backspace"
+    }
+  ],
+  "periodic-notes:show-date-switcher": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "D"
+    }
+  ],
+  "periodic-notes:switch-calendarset": [
     {
       "modifiers": [
         "Mod",
@@ -394,141 +534,7 @@
       "key": "S"
     }
   ],
-  "obsidian-excalidraw-plugin:toggle-lock": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl"
-      ],
-      "key": "E"
-    }
-  ],
-  "obsidian-excalidraw-plugin:insert-link": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl"
-      ],
-      "key": "K"
-    }
-  ],
-  "pane-relief:maximize": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "0"
-    }
-  ],
-  "obsidian-minimal-settings:toggle-minimal-switch": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl",
-        "Mod"
-      ],
-      "key": "0"
-    }
-  ],
-  "editor:insert-callout": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "P"
-    }
-  ],
-  "editor:cycle-list-checklist": [],
-  "editor:toggle-checklist-status": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "Enter"
-    }
-  ],
-  "theme:switch": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl",
-        "Mod"
-      ],
-      "key": "T"
-    }
-  ],
-  "workspace:goto-tab-1": [],
-  "workspace:goto-tab-2": [],
-  "workspace:goto-tab-3": [],
-  "workspace:goto-tab-4": [],
-  "workspace:goto-tab-5": [],
-  "workspace:goto-tab-6": [],
-  "workspace:goto-tab-7": [],
-  "workspace:goto-tab-8": [],
-  "workspace:goto-last-tab": [],
-  "editor:save-file": [],
-  "file-explorer:open": [],
-  "open-with-default-app:show": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl",
-        "Mod"
-      ],
-      "key": "I"
-    }
-  ],
-  "obsidian-auto-link-title:enhance-url-with-title": [],
-  "backlink:open-backlinks": [
-    {
-      "modifiers": [
-        "Alt",
-        "Mod"
-      ],
-      "key": "B"
-    }
-  ],
-  "workspace:split-vertical": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl",
-        "Mod"
-      ],
-      "key": "ArrowRight"
-    }
-  ],
-  "workspace:split-horizontal": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl",
-        "Mod"
-      ],
-      "key": "ArrowDown"
-    }
-  ],
-  "periodic-notes:next-daily-note": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "'"
-    }
-  ],
-  "editor:rename-heading": [],
-  "workspace:previous-tab": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "["
-    }
-  ],
-  "workspace:next-tab": [
+  "hotkeysplus-obsidian:toggle-readable-length": [
     {
       "modifiers": [
         "Mod",
@@ -537,71 +543,37 @@
       "key": "]"
     }
   ],
-  "pane-relief:go-next": [],
-  "pane-relief:go-prev": [],
-  "outline:open-for-current": [
+  "publish:view-changes": [
     {
       "modifiers": [
-        "Alt",
+        "Mod",
+        "Shift"
+      ],
+      "key": "P"
+    }
+  ],
+  "periodic-notes:open-daily-note": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": "2"
+    },
+    {
+      "modifiers": [
         "Mod"
       ],
-      "key": "O"
+      "key": "9"
     }
   ],
-  "app:open-help": [],
-  "editor:fold-more": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl"
-      ],
-      "key": "ArrowUp"
-    }
-  ],
-  "editor:fold-less": [
-    {
-      "modifiers": [
-        "Alt",
-        "Ctrl"
-      ],
-      "key": "ArrowDown"
-    }
-  ],
-  "canvas:new-file": [
+  "daily-notes:goto-prev": [
     {
       "modifiers": [
         "Alt",
         "Ctrl",
         "Mod"
       ],
-      "key": "N"
-    }
-  ],
-  "periodic-notes:open-daily-note": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "D"
-    }
-  ],
-  "obsidian-advanced-slides:open-advanced-slides-preview": [],
-  "obsidian-text-format:text-format-merge-line": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "'"
-    }
-  ],
-  "obsidian-text-format:text-format-remove-blank-line": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": ";"
+      "key": "J"
     }
   ],
   "workspace:open-in-new-window": [
@@ -613,44 +585,13 @@
       "key": "`"
     }
   ],
-  "workspace:close-window": [],
-  "grappling-hook:cycle-starred-notes": [],
-  "grappling-hook:alternate-note": [],
-  "cycle-through-panes:focus-on-last-active-pane": [
+  "periodic-notes:open-prev-daily-note": [
     {
       "modifiers": [
-        "Alt"
-      ],
-      "key": "Q"
-    }
-  ],
-  "cycle-through-panes:focus-on-last-active-pane-reverse": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "W"
-    }
-  ],
-  "markdown:toggle-preview": [
-    {
-      "modifiers": [],
-      "key": "F3"
-    },
-    {
-      "modifiers": [
+        "Alt",
         "Mod"
       ],
-      "key": "E"
-    }
-  ],
-  "bookmarks:bookmark-current-view": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "B"
+      "key": "7"
     }
   ],
   "editor:toggle-comments": [
@@ -658,93 +599,7 @@
       "modifiers": [
         "Mod"
       ],
-      "key": "/"
-    }
-  ],
-  "periodic-notes:switch-calendarset": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "U"
-    }
-  ],
-  "switcher:open": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "O"
-    }
-  ],
-  "theme:use-light": [
-    {
-      "modifiers": [],
-      "key": "F2"
-    }
-  ],
-  "theme:use-dark": [
-    {
-      "modifiers": [],
-      "key": "F1"
-    }
-  ],
-  "command-palette:open": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "P"
-    },
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "K"
-    }
-  ],
-  "hotkeysplus-obsidian:toggle-readable-length": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "\\"
-    }
-  ],
-  "workspace:toggle-stacked-tabs": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "S"
-    }
-  ],
-  "file-explorer:move-file": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "M"
-    }
-  ],
-  "periodic-notes:open-monthly-note": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "M"
-    }
-  ],
-  "calendar:open-weekly-note": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "D"
+      "key": "7"
     }
   ]
 }
