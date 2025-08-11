@@ -1,0 +1,35 @@
+node_modules
+yarn.lock
+package-lock.json
+*.dump.*
+
+.DS_Store
+*.DS_Store
+**/.DS_Store
+
+# Temp excel file
+~$*.xl*
+
+# For special editor
+.codestory.json
+.vscode/*
+
+# For core obsidian
+.trash
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/canvas.json
+
+.obsidian/themes/*
+.obsidian/icons/*
+
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/obsidian-icon-folder/icons/*
+
+.obsidian/plugins_2/*/manifest.json
+.obsidian/plugins_2/*/main.js
+.obsidian/plugins_2/*/styles.css
+.obsidian/plugins_2/obsidian-icon-folder/icons/*
