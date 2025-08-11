@@ -28,3 +28,6 @@ package-lock.json
 .obsidian/plugins/*/main.js
 .obsidian/plugins/*/styles.css
 .obsidian/plugins/obsidian-icon-folder/icons/*
+
+# Special plugins - setup manual tay lại
+.obsidian/plugins/obsidian-advanced-slides/*/*
