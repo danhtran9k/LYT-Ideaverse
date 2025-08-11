@@ -1,0 +1,8 @@
+{
+  "useForwardLinks": true,
+  "useBackLinks": true,
+  "useTags": false,
+  "skipMOCs": false,
+  "MOCMaxLinks": 5,
+  "enableHighContrast": false
+}

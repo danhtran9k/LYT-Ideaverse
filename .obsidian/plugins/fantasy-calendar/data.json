@@ -1,0 +1,16 @@
+{
+  "calendars": [],
+  "currentCalendar": null,
+  "defaultCalendar": null,
+  "eventPreview": false,
+  "configDirectory": null,
+  "path": "/",
+  "parseDates": false,
+  "dateFormat": "YYYY-MM-DD",
+  "dailyNotes": false,
+  "version": {
+    "major": null,
+    "minor": null,
+    "patch": null
+  }
+}

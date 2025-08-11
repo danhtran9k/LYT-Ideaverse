@@ -1,0 +1,10 @@
+{
+  "targetAttributes": [
+    "kind"
+  ],
+  "presetFields": [],
+  "displayFieldsInContextMenu": true,
+  "globallyIgnoredFields": [],
+  "classFilesPath": "",
+  "getFromInlineField": true
+}

@@ -1,0 +1,14 @@
+{
+  "apiKey": "W8qzRfjAIaM1mWOS684l1eXFt",
+  "apiSecret": "q27mN06V5kJwAXlh6pgiXrGLT91FhjAmoPFIChCP6m98hS48sD",
+  "accessToken": "15394487-XVYxz0q3mG2X5MRmdVWy9mvyohqGSObp20hucTb8e",
+  "accessTokenSecret": "jOFaYvxEH2tOzn3nTXKwWoHqJ9sT7orfnEG32HUAinqGp",
+  "postTweetTag": "#output/twitter",
+  "secureMode": false,
+  "scheduling": {
+    "enabled": true,
+    "url": "https://note-tweet.herokuapp.com",
+    "password": "asdf",
+    "cronStrings": []
+  }
+}

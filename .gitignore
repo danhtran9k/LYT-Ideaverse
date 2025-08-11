@@ -28,8 +28,3 @@ package-lock.json
 .obsidian/plugins/*/main.js
 .obsidian/plugins/*/styles.css
 .obsidian/plugins/obsidian-icon-folder/icons/*
-
-.obsidian/plugins_2/*/manifest.json
-.obsidian/plugins_2/*/main.js
-.obsidian/plugins_2/*/styles.css
-.obsidian/plugins_2/obsidian-icon-folder/icons/*

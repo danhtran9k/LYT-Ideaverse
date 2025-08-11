@@ -1,0 +1,202 @@
+{
+  "mapMarkers": [
+    {
+      "id": "2022-01-23",
+      "lastAccessed": 1647025746499,
+      "markers": [
+        {
+          "id": "ID_fb9beb891a6a",
+          "type": "Meta",
+          "loc": [
+            -2.13079833984375,
+            5.4549560546875
+          ],
+          "link": "LYT Notes 34",
+          "layer": "%5B%5BLYT%20PKM%20Planet%20-%20Map%20Sketch.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": [
+            0.6926928323412699,
+            0.3607700892857143
+          ],
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [
+        {
+          "type": "polyline",
+          "color": "#3388FF",
+          "vertices": [
+            {
+              "lat": -0.88885498046875,
+              "lng": 3.700164794921875,
+              "id": "ID_190bcb5b3a2b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -0.946014404296875,
+              "lng": 4.463134765625,
+              "id": "ID_38a88aca7b88",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -1.3538818359375,
+              "lng": 4.94171142578125,
+              "id": "ID_bb09691b7828",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": -2.13079833984375,
+              "lng": 5.4549560546875,
+              "id": "ID_5b4beb4b795b",
+              "targets": {
+                "vertexIds": [],
+                "markerId": "ID_fb9beb891a6a"
+              }
+            }
+          ],
+          "arrows": true,
+          "reversed": false
+        }
+      ],
+      "files": [
+        "Times/2022-01-23.md"
+      ]
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-marker",
+    "color": "#dddddd",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    }
+  },
+  "markerIcons": [
+    {
+      "type": "MOC",
+      "iconName": "map",
+      "color": "#5dbcd2",
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Evergreen",
+      "iconName": "tree",
+      "color": "#67c073",
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Meta",
+      "iconName": "ruler",
+      "color": "#dddddd",
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Scope",
+      "iconName": "microscope",
+      "color": "#c7c400",
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Project",
+      "iconName": "tasks",
+      "color": "#d669bc",
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    },
+    {
+      "type": "Anchorr",
+      "iconName": "anchor",
+      "color": "#b9adff",
+      "layer": true,
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "isImage": false,
+      "tags": [],
+      "minZoom": null,
+      "maxZoom": null
+    }
+  ],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": false,
+  "layerMarkers": true,
+  "previousVersion": "5.0.3",
+  "version": {
+    "major": 5,
+    "minor": 0,
+    "patch": 3
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "hover",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {},
+  "enableDraw": true,
+  "defaultUnitType": "imperial",
+  "defaultTile": "https://stamen-tiles.a.ssl.fastly.net/terrain/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://stamen-tiles.a.ssl.fastly.net/terrain/{z}/{x}/{y}.png",
+  "defaultAttribution": "Map tiles by <a href=\"http://stamen.com\">Stamen Design</a>, under <a href=\"http://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>. Data by <a href=\"http://openstreetmap.org\">OpenStreetMap</a>, under <a href=\"http://www.openstreetmap.org/copyright\">ODbL</a>."
+}
